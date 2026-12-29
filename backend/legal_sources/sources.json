@@ -1,0 +1,26 @@
+[
+  {
+    "filename": "contract_act.pdf",
+    "title": "Indian Contract Act, 1872",
+    "jurisdiction": "India",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/e7571d39-11a7-4a2c-86e3-c515ae43e617/content",
+    "retrieved_date": "2026-12-26",
+    "start_page": 10
+  },
+  {
+    "filename": "consumer_protection_act.pdf",
+    "title": "Consumer Protection Act, 2019",
+    "jurisdiction": "India",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/0fafbf84-a511-49f7-a923-9bc4f5c54e68/content",
+    "retrieved_date": "2026-12-26",
+    "start_page": 6
+  },
+  {
+    "filename": "it_act.pdf",
+    "title": "Information Technology Act, 2000",
+    "jurisdiction": "India",
+    "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/770a7d02-48f2-4274-bab9-10d0f48ee264/content",
+    "retrieved_date": "2026-12-26",
+    "start_page": 7
+  }
+]
